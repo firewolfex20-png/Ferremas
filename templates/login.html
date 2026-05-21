@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Login Ferremas</title>
+
+    <link rel="stylesheet" <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <img src="/static/img/logo1.jpg">
+
+    </div>
+
+    <div class="contenedor">
+
+        <img src="/static/img/logo.jpg" class="logo-centro">
+
+        <h1>Iniciar Sesión</h1>
+
+        <form action="/login" method="POST">
+
+            <input type="email" name="correo" placeholder="Correo" required>
+
+            <input type="password" name="password" placeholder="Contraseña" required>
+
+            <button type="submit" class="boton">
+
+                Ingresar
+
+            </button>
+            <a href="/registro-form" style="
+display:block;
+margin-top:15px;
+color:#0066ff;
+text-decoration:none;
+font-size:20px;
+">
+
+                Crear cuenta
+
+            </a>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

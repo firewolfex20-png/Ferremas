@@ -1,0 +1,258 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0b1f3a,#1e4f8f);
+    min-height:100vh;
+}
+
+.navbar{
+    background:#ff7b00e6;
+    height:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 40px;
+}
+
+.navbar img{
+    width:60px;
+    background:white;
+    padding:5px;
+    border-radius:10px;
+}
+
+.titulo-navbar{
+    color:white;
+    font-size:38px;
+    margin:0;
+}
+
+.nav-links{
+    display:flex;
+    gap:15px;
+}
+
+.nav-links a{
+    background:rgb(255, 255, 255);
+    color:#ff7a00;
+    padding:12px 20px;
+    border-radius:7px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links button{
+    background:white;
+    color:#ff7a00;
+    padding:12px 20px;
+    border-radius:7px;
+    text-decoration:none;
+    font-weight:bold;
+    border:none;
+}
+
+.nav-links button:hover{
+    background:#ff7300;
+    color:white;
+}
+
+.nav-links a:hover{
+    background:#ff7300;
+    color:white;
+}
+
+.contenedor{
+    background:white;
+    width:430px;
+    padding:40px;
+    border-radius:7px;
+    text-align:center;
+    box-shadow:0px 0px 25px rgba(0,0,0,0.4);
+    margin:80px auto;
+}
+
+.contenedor input{
+    height:auto;
+    min-height:50px;
+}
+
+.contenedor .boton{
+    margin-top:10px;
+}
+
+.logo-centro{
+    width:180px;
+    margin-bottom:20px;
+}
+
+h1{
+    color:#0b1f3a;
+    margin-bottom:30px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border-radius:7px;
+    border:2px solid #dcdcdc;
+    font-size:15px;
+    box-sizing:border-box;
+}
+
+.boton{
+    width:100%;
+    padding:10px;
+    background:#ff7a00;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    display:block;
+    text-decoration:none;
+    box-sizing:border-box;
+}
+
+.boton:hover{
+    background:#ff5e0083;
+}
+
+.productos-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:10px;
+    padding:20px;
+}
+
+.productos-cliente{
+    padding-left:330px;
+}
+
+.producto-card{
+    background:white;
+    border-radius:7px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.producto-card:hover{
+    transform:translateY(-5px);
+}
+
+.producto-card img{
+    width:100%;
+    height:170px;
+    object-fit:contain;
+    padding:2px;
+    background:#f2f2f2;
+    box-sizing:border-box;
+}
+
+.producto-info{
+    padding:3px;
+    text-align:center;
+}
+
+.producto-info h2{
+    color:#0b1f3a;
+    font-size:20px;
+}
+
+.precio{
+    color:#ff7300;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.stock{
+    font-size:18px;
+    color:#333;
+}
+
+.carrito{
+    position:absolute;
+    left:20px;
+    top:100px;
+    width:300px;
+    background:rgb(255, 255, 255);
+    border-radius:7px;
+    padding:20px;
+    box-shadow:0 0 25px rgba(0, 17, 255, 0.35);
+    z-index:999;
+    max-height:122vh;
+    overflow-y:auto;
+}
+
+.carrito h2{
+    margin-top:0;
+    color:#000000;
+}
+
+.carrito-item{
+    border-bottom:1px solid #000000;
+    padding:10px 0;
+}
+
+.total-carrito{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    color:#ff7300;
+}
+
+.btn-eliminar{
+    width:100%;
+    padding:10px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    box-sizing:border-box;
+    margin-top:10px;
+}
+
+.btn-eliminar:hover{
+    background:darkred;
+    color:white;
+}
+
+.modal-content{
+    border-radius:20px;
+    padding:10px;
+}
+
+.modal-body form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.modal-body input{
+    width:100%;
+    padding:16px;
+    border-radius:12px;
+    border:2px solid #dcdcdc;
+    font-size:16px;
+}
+
+.modal-body select{
+    width:100%;
+    padding:16px;
+    border-radius:12px;
+    border:2px solid #dcdcdc;
+    font-size:16px;
+}
+
+.modal-dialog{
+    max-width:750px;
+}
